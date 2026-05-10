@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curvature Continuity | Ultra Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient background -->
+    <div class="ambient-glow">
+        <div class="glow glow-red"></div>
+        <div class="glow glow-blue"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="pill">Design Details</div>
+            <h1>Curvature Continuity</h1>
+            <p>เปรียบเทียบความเรียบเนียนของขอบมนระหว่าง CSS <code>border-radius</code><br>และรูปทรง <strong>Squircle</strong> ที่ถูกใช้ในอุปกรณ์ของ Apple</p>
+            
+            <div class="toggle-wrapper">
+                <div class="toggle-slider"></div>
+                <button class="toggle-btn active" id="btnSeparate">Glass Cards</button>
+                <button class="toggle-btn" id="btnOverlay">Blueprint</button>
+            </div>
+        </header>
+
+        <div class="stage">
+            <!-- Standard Box -->
+            <div class="box-wrapper standard-wrapper">
+                <div class="glass-panel standard-panel">
+                    <div class="standard-outline"></div>
+                    <div class="content">
+                        <span>Standard</span>
+                        <small>border-radius: 65px</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Squircle Box -->
+            <div class="box-wrapper squircle-wrapper">
+                <div class="glass-panel squircle-panel">
+                    <div class="content">
+                        <span>Squircle</span>
+                        <small>G2 Continuous</small>
+                    </div>
+                </div>
+                <!-- Glass border (visible in separate mode) -->
+                <svg class="squircle-glass-border" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 130,0 L 176.8,0 C 230.9,0 260,29.1 260,83.2 L 260,176.8 C 260,230.9 230.9,260 176.8,260 L 83.2,260 C 29.1,260 0,230.9 0,176.8 L 0,83.2 C 0,29.1 29.1,0 83.2,0 Z" />
+                </svg>
+                <!-- Blue outline (visible in overlay mode) -->
+                <svg class="squircle-outline" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 130,0 L 176.8,0 C 230.9,0 260,29.1 260,83.2 L 260,176.8 C 260,230.9 230.9,260 176.8,260 L 83.2,260 C 29.1,260 0,230.9 0,176.8 L 0,83.2 C 0,29.1 29.1,0 83.2,0 Z" />
+                </svg>
+            </div>
+
+            <!-- Hint pointing to the divergence -->
+            <div class="hint">
+                <div class="hint-line"></div>
+                <div class="hint-text">
+                    เส้น <strong class="blue">Squircle</strong> จะค่อยๆ เริ่มโค้งก่อนเส้น <strong class="red">Standard</strong><br>ทำให้ได้มุมที่ลื่นไหลกลมกลืนไปกับขอบ
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copy Source Code Button -->
+    <button class="copy-code-btn" id="copyBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+        <span>Copy Source Code</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
